@@ -488,7 +488,7 @@ main{
 }
 
 .first-div-of-first-splide h1 {
-    color: #fff;
+    color: #FFFFFF;
     font-size: calc(2.75vw + 11.2px);
 }
 
@@ -505,7 +505,7 @@ main{
 .first-div-of-first-splide nav ul li a {
     font-size: 23px;
     text-decoration: none;
-    color: #fff;
+    color: #FFFFFF;
 }
 
 @media (max-width: 1440px) {
@@ -572,36 +572,36 @@ main{
     margin-bottom: 20px;
 }
 
-.diffine-of-actors {
+.name-of-main-actors {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.diffine-of-actors h1 {
+.name-of-main-actors h1 {
     color: #fff;
     font-size: calc(2.8125vw + 11px);
 }
 
-.diffine-of-actors nav ul {
+.name-of-main-actors nav ul {
     display: flex;
     gap: 20px;
     align-items: center;
 }
 
-.diffine-of-actors nav ul li {
+.name-of-main-actors nav ul li {
     list-style: none;
 }
 
-.diffine-of-actors nav ul li a {
+.name-of-main-actors nav ul li a {
     font-size: 13px;
     text-decoration: none;
     color: #fff;
 }
 
 @media (max-width: 768px) {
-    .diffine-of-actors {
+    .name-of-main-actors {
         width: 100%;
         display: flex;
         flex-direction: column;
@@ -609,7 +609,7 @@ main{
     }
 }
 
-.contener-of-artors {
+.parent-of-card-of-popular-octors {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     justify-content: space-between;
@@ -617,17 +617,17 @@ main{
     gap: 20px;
 }
 
-.main-actors {
+.card-of-popular-octors {
     position: relative;
     width: auto;
 }
 
-.main-actors img {
+.card-of-popular-octors img {
     width: 100%;
     height: auto;
 }
 
-.text-inside-main-actors {
+.name-of-popular-movie-octors {
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -638,24 +638,24 @@ main{
     bottom: 5%;
 }
 
-.main-infomation p {
+.name-of-popular-movie-octors p {
     color: gold;
 }
 
-.text-inside-main-actors {
+.Discuss-of-card-of-popular-octors {
     display: flex;
     flex-direction: column;
 }
 
-.text-inside-main-actors h3 {
+.Discuss-of-card-of-popular-octors h3 {
     color: #FFFFFF;    
 }
 
-.main-infomation span {
+.Discuss-of-card-of-popular-octors span {
     color: #FFFFFF;
 }
 
-.main-infomation-of-another-actors {
+.card-of-another-octors {
     border-radius: 10px;
     padding-top: 5%;
     padding-left: 5%;
@@ -670,39 +670,39 @@ main{
     align-items: center;
 }
 
-.another-actors {
+.name-of-another-octors {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.infomation-of-another-actors {
+.content-place {
     display: flex;
     flex-direction: column;
     gap: calc(0.03125vw + 4px);
 }
 
-.infomation-of-another-actors span {
+.place {
     color: gold;
     font-size: calc(0.025vw + 13.2px);
 }
 
-.main-infomation-of-another-actors h4 {
+.content-place h4 {
     font-family: Qanelas;
     font-weight: 700;
     font-size: calc(0.03125vw + 14px);
     color: #FFFFFF;
 }
 
-.main-infomation-of-another-actors p {
+.english-name {
     font-family: Qanelas;
     font-weight: 600;
     font-size: calc(0.05vw + 8.4px);
     color: gray;
 }
 
-.main-infomation-of-another-actors span {
+.age {
     color: gold;
     font-size: calc(0.025vw + 13.2px);
 }
@@ -720,4 +720,186 @@ main{
         position: absolute;
         top: 100%;
     }
+}
+
+.last-news {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.last-news-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.last-news-head h1 {
+    color: #fff;
+    font-size: calc(2.0625vw + 207.4px);
+}
+
+.all-news a {
+    color: #FFFFFF;
+}
+
+.news-cards {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-news {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.main-news-img {
+    width: 100%;
+}
+
+.text-in-main-news {
+    position: absolute;
+    top: 5%;
+    left: 3%;
+    bottom: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.not-main {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.not-main span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #fff;
+}
+
+.main h4{
+    color: hsl(0, 0%, 100%);
+    font-size: calc(1.5625vw + 15px);
+}
+
+.main p {
+    color: #fff;
+}
+
+.parent-of-news {
+    width: auto;
+}
+
+.new {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.new img {
+    width: 100%;
+    height: auto;
+}
+
+.new2 {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.new2 img {
+    width: 100%;
+    height: auto;
+}
+
+.new1 {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.new1 img {
+    width: 100%;
+    height: auto;
+}
+
+.text-in-news {
+    position: absolute;
+    top: 5%;
+    bottom: 5%;
+    left: 3%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.text-in-news span {
+    color: #fff;
+    font-size: calc(0.3125vw + 12px);
+}
+
+.text-in-news button {
+    color: #fff;
+    background: #3657CB94;
+    border: 2px solid #FFFFFF;
+}
+
+@media (max-width: 1220px) {
+    .last-news {
+        padding-top: 50%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .news-cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .parent-of-news {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 768px) {
+    .new1 {
+        display: none;
+    }
+}
+
+@media (max-width: 476px) {
+    .new2 {
+        display: none;
+    }
+
+    .main p {
+        display: none;
+    }
+}
+
+@media (max-width: 590px) {
+    .all-news {
+        display: none;
+    }
+}
+
+.weiting-news {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
