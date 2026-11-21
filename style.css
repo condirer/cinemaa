@@ -727,7 +727,7 @@ main{
 }
 
 .last-news {
-    margin-bottom: 20px;
+    margin-bottom: 82px;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -746,6 +746,8 @@ main{
 }
 
 .all-news a {
+    width: 176px;
+    height: 27px;
     color: #FFFFFF;
 }
 
@@ -899,4 +901,78 @@ main{
     .all-news {
         display: none;
     }
+}
+
+.weiting-news {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.name-of-weiting-news {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.name-of-weiting-news h1 {
+    color: #fff;
+    font-size: calc(2.0625vw + 20.4px);
+}
+
+.show-the-slides {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.show-the-slides span {
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .weiting-news {
+        position: relative;
+        padding-top: 50px;
+    }
+    
+    .name-of-weiting-news {
+        position: absolute;
+        top: 0;
+        flex-direction: column;
+        gap: 280px;
+    }
+}
+
+#splide2 .splide {
+    width: 100%;
+}
+
+#splide2 .splide__list {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+}
+
+#splide2 .splide__slide {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+#splide2 .splide__slide img {
+    width: 100%;
+}
+
+#splide2 .splide__slide .name-of-movei-splide {
+    font-size: 13px;
+    color: #FFFFFF;
+}
+
+#splide2 .splide__slide .time-to-open {
+    font-size: 11px;
+    color: gold;
 }
