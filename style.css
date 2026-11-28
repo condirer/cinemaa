@@ -910,14 +910,14 @@ main{
     gap: 20px;
 }
 
-.name-of-weiting-news {
+.name-weiting-news {
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.name-of-weiting-news h1 {
+.name-weiting-news h2 {
     color: #fff;
     font-size: calc(2.0625vw + 20.4px);
 }
@@ -926,6 +926,7 @@ main{
     display: flex;
     align-items: center;
     gap: 5px;
+    color: #fff;
 }
 
 .show-the-slides span {
