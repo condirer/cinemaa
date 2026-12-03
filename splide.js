@@ -23,4 +23,4 @@ document.addEventListener('DOMContentLoaded', function() {
         pagination: true,
         arrows: true
     }).mount();
-    
+})

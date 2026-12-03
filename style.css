@@ -537,33 +537,35 @@ main{
     }
 }
 
-#splide1 .splide {
+ #splide1 .splide {
     width: 100%;
 }
 
-#splide1 .splide__list {
+ #splide1 .splide__list {
     width: 100%;
     display: flex;
     gap: 5px;
 }
 
-#splide1 .splide__slide {
+ #splide1 .splide__slide {
     width: 100%;
+    height: 100%;
     display: flex;
     flex-direction: column;
     list-style: none;
 }
 
-#splide1 .splide__slide img {
+ #splide1 .splide__slide img {
     width: 100%;
+    height: 100%;
 }
 
-#splide1 .splide__slide h4 {
+ #splide1 .splide__slide h4 {
     font-size: 13px;
     color: #FFFFFF;
 }
 
-#splide1 .splide__slide span {
+ #splide1 .splide__slide span {
     font-size: 11px;
     color: gold;
 }
