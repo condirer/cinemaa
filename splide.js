@@ -23,4 +23,23 @@ document.addEventListener('DOMContentLoaded', function() {
         pagination: true,
         arrows: true
     }).mount();
+    new Splide('#splide3', {
+        type: 'slide',
+        breakpoints: {
+            1920: { perPage: 5 },
+            1024: {
+                grid: {
+                    cols: 3,
+                    gap: {
+                        row: '40px',
+                        col: '40px',
+                    },
+                },
+            },
+            460: { perPage: 4 }
+        },
+        perMove: 1,
+        pagination: true,
+        arrows: true,
+    }).mount();
 })
