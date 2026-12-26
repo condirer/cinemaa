@@ -170,9 +170,9 @@ main{
 }
 
 .nowadays-cards {
-    grid-template-columns: repeat(4, 1fr);
     display: grid;
-    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
     align-items: center;
     gap: 10px;
 }
@@ -978,4 +978,212 @@ main{
 #splide2 .splide__slide .time-to-open {
     font-size: 11px;
     color: gold;
+}
+
+.special-packets{
+    display: flex;    
+    flex-direction: column;   
+    align-items: center;    
+    margin-top: 20px;
+}
+
+.start-title{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.start-title h1{
+    font-family: "Qanelas" sans-serif;
+    font-weight: 900;
+    font-size: 65px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+ 
+.start-title h3{
+    font-family: "Qanelas" sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.country{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.town{
+    text-decoration: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.registration {
+    padding-top: 10%;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-bottom: 118px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(./img10/many-films.png);
+    background-color: #1D3AA0E5;
+    background-repeat: no-repeat;
+}
+
+.write-here {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.write-here h3 {
+    color: #fff;
+    font-size: calc(1.6875vw + 17.6px);
+}
+
+.write-here p {
+    color: #fff;
+    font-size: calc(0.5vw + 13.4px);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.sent {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.sent input {
+    width: 60%;
+    height: calc(0.5625vw + 60.2px);
+    border-radius: 10px;
+    border: 2px solid #FFFFFF;
+}
+
+.sent button {
+    width: calc(1.5625vw + 152px);
+    height: calc(0.5625vw + 60.2px);
+    border-radius: 10px;
+    border: 2px solid gold;
+    background-color: gold;
+    cursor: pointer;
+}
+
+.document {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.document button{
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    border: 2px solid yellow;
+    background-color: yellow;
+}
+
+.document span {
+    color: #FFFFFF;
+}
+
+.document a {
+    color: yellow;
+}
+
+@media (max-width: 680px) {
+    .sent {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .sent input {
+        width: 100%;
+    }
+
+    .sent button {
+        width: 100%;
+    }
+}
+
+.futer{
+    padding-top: 61px;
+    padding-bottom: 49px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.all-futers{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 19px;
+}
+
+.futear{
+        color: #3C4767;
+        justify-content: space-between;
+}
+
+.ull{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    text-decoration: none;
+    align-items: center;
+    gap: 10px;
+}
+
+.futears{
+    font-family: "Qanelas" sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 119%;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.futers{
+    font-family: "Qanelas" sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 119%;
+    text-align: center;
+    color : #E3E6F0B8;
+}
+
+.fuitears{
+    font-family: "Qanelas" sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 119%;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    color : #E3E6F0B8;
+    cursor: pointer;
+
 }
